@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Resume Builder • Templates & Editor</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+<header class="header">
+  <h1>Choose a Template & Edit</h1>
+</header>
+
+<main class="container">
+  <section class="templates-grid" id="templatesGrid">
+    <!-- 5 templates -->
+  </section>
+
+  <section class="editor card">
+    <h2>Interactive Editor</h2>
+    <p class="muted">Drag and drop sections to reorder. Click fields to edit inline.</p>
+
+    <div class="editor-layout">
+      <aside>
+        <h3>Sections Order</h3>
+        <ul id="sectionList" class="draggable">
+          <li draggable="true" data-section="summary">Summary</li>
+          <li draggable="true" data-section="experience">Experience</li>
+          <li draggable="true" data-section="education">Education</li>
+          <li draggable="true" data-section="skills">Skills</li>
+          <li draggable="true" data-section="projects">Projects</li>
+        </ul>
+      </aside>
+
+      <div class="preview" id="resumePreview" aria-live="polite"></div>
+    </div>
+
+    <div class="row between">
+      <a class="btn" href="page2.html">Back</a>
+      <a class="btn btn-primary" href="download.html" id="toDownload">Next: Export</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer container">
+  <p class="brand">Resume Builder In Seconds</p>
+  <p class="contact">Contact: <a href="mailto:shravanipatil1905@gmail.com">shravanipatil1905@gmail.com</a></p>
+  <p class="copy">© 2025 Resume Builder In Seconds. All rights reserved.</p>
+</footer>
+</body>
+</html>

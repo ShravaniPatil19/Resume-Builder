@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Resume Builder • Export & Feedback</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+<header class="header">
+  <h1>Export Your Resume</h1>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h2>Download Options</h2>
+    <p class="muted">Your resume stays on your device. Export it the way you like.</p>
+    <div class="row wrap">
+      <button class="btn btn-primary" id="printPdfBtn">Print / Save as PDF</button>
+      <button class="btn btn-outline" id="downloadDocBtn">Download as Word (.doc)</button>
+      <button class="btn" id="downloadHtmlBtn">Download as HTML</button>
+    </div>
+    <div class="preview-frame">
+      <iframe id="exportFrame" title="Resume Preview" sandbox="allow-same-origin allow-modals allow-downloads"></iframe>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Feedback</h2>
+    <p class="muted">Help us improve. Your input is stored locally unless you send it via email.</p>
+    <form id="feedbackForm" class="grid">
+      <label>Your thoughts
+        <textarea id="feedbackText" rows="4" placeholder="What worked well? What needs improvement?"></textarea>
+      </label>
+      <div class="row gap">
+        <button class="btn btn-primary" id="saveFeedbackBtn">Save Feedback</button>
+        <a class="btn btn-outline" id="emailFeedbackBtn" href="#">Email Feedback</a>
+      </div>
+      <div id="feedbackMsg" class="success" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <section class="card">
+    <h2>Privacy & Security</h2>
+    <ul class="muted">
+      <li>All data is stored in your browser (localStorage) by default. Optionally you can save to your account.</li>
+      <li>You can clear data from Settings → Clear browsing data or click “Reset” below.</li>
+      <li>We recommend not using public/shared computers for sensitive information.</li>
+    </ul>
+    <button class="btn danger" id="resetAllBtn">Reset All Data</button>
+  </section>
+</main>
+
+<footer class="site-footer container">
+  <p class="brand">Resume Builder In Seconds</p>
+  <p class="contact">Contact: <a href="mailto:shravanipatil1905@gmail.com">shravanipatil1905@gmail.com</a></p>
+  <p class="copy">© 2025 Resume Builder In Seconds. All rights reserved.</p>
+</footer>
+</body>
+</html>

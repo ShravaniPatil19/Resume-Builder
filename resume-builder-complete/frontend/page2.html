@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <title>Resume Builder • Account & Details</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="main.js"></script>
+</head>
+<body>
+<header class="header">
+  <h1>Welcome • Sign in or Create your account</h1>
+</header>
+
+<main class="container narrow">
+  <!-- Auth Section -->
+  <section id="authSection" class="card form-container">
+    <h2 id="authTitle">Login</h2>
+    <p id="authHint" class="muted">Enter your credentials below.</p>
+    <form id="authForm" class="grid">
+      <label>Email
+        <input type="email" id="authEmail" placeholder="you@example.com" required />
+      </label>
+      <label>Password
+        <input type="password" id="authPassword" placeholder="••••••••" minlength="6" required />
+      </label>
+      <div class="row end">
+        <button type="submit" class="btn btn-primary" id="authBtn">Continue</button>
+      </div>
+      <p class="muted" id="authSwap"></p>
+      <p class="hint">We use your browser's storage to keep you signed in. <b>No server</b> involved by default unless you connect one.</p>
+      <div id="authError" class="error" role="alert" aria-live="polite"></div>
+    </form>
+  </section>
+
+  <!-- Builder Section -->
+  <section id="builderSection" class="card hidden">
+    <h2>Let's build your resume</h2>
+    <p class="muted">Follow the guided steps. You can edit or rearrange later.</p>
+
+    <form id="resumeForm">
+      <!-- Step 1: Personal -->
+      <fieldset>
+        <legend>1) Personal Information</legend>
+        <div class="grid">
+          <label>Full Name
+            <input type="text" name="name" placeholder="Shravani Patil" required />
+          </label>
+          <label>Job Title
+            <input type="text" name="title" placeholder="Front-End Developer" />
+          </label>
+          <label>Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>Phone
+            <input type="tel" name="phone" placeholder="+91 99999 99999" />
+          </label>
+          <label>Location
+            <input type="text" name="location" placeholder="Pune, India" />
+          </label>
+          <label>LinkedIn
+            <input type="url" name="linkedin" placeholder="https://linkedin.com/in/username" />
+          </label>
+          <label>Portfolio
+            <input type="url" name="portfolio" placeholder="https://your-portfolio.com" />
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Step 2: Summary -->
+      <fieldset>
+        <legend>2) Professional Summary</legend>
+        <textarea name="summary" rows="4" placeholder="2–3 lines summarizing your skills, experience, and impact."></textarea>
+      </fieldset>
+
+      <!-- Step 3: Experience -->
+      <fieldset>
+        <legend>3) Experience</legend>
+        <div id="expList" class="repeaters"></div>
+        <button class="btn btn-outline" data-add="experience">+ Add Experience</button>
+      </fieldset>
+
+      <!-- Step 4: Education -->
+      <fieldset>
+        <legend>4) Education</legend>
+        <div id="eduList" class="repeaters"></div>
+        <button class="btn btn-outline" data-add="education">+ Add Education</button>
+      </fieldset>
+
+      <!-- Step 5: Skills -->
+      <fieldset>
+        <legend>5) Skills</legend>
+        <input type="text" id="skillsInput" placeholder="e.g., HTML, CSS, JavaScript" />
+        <button class="btn btn-outline" id="addSkillBtn" type="button">Add Skill</button>
+        <div id="skillsChips" class="chips"></div>
+      </fieldset>
+
+      <!-- Step 6: Projects -->
+      <fieldset>
+        <legend>6) Projects</legend>
+        <div id="projList" class="repeaters"></div>
+        <button class="btn btn-outline" data-add="project">+ Add Project</button>
+      </fieldset>
+
+      <div class="row between">
+        <a class="btn" href="index.html">Back</a>
+        <button class="btn btn-primary" id="toTemplates">Next: Choose Template</button>
+      </div>
+      <div id="formError" class="error" role="alert" aria-live="polite"></div>
+    </form>
+  </section>
+</main>
+
+<footer class="site-footer container">
+  <p class="brand">Resume Builder In Seconds</p>
+  <p class="contact">Contact: <a href="mailto:shravanipatil1905@gmail.com">shravanipatil1905@gmail.com</a></p>
+  <p class="copy">© 2025 Resume Builder In Seconds. All rights reserved.</p>
+</footer>
+</body>
+</html>
